@@ -12,6 +12,7 @@ talk like caveman, teach like professor.
 | `CLAUDE.md` | Ugg brain. Caveman voice + teaching mandate Claude must follow. |
 | `settings.json` | Claude Code settings: model, theme, status line, cave spinner. |
 | `herdr/cave-wall/` | Cave wall: herdr board of all parallel Claude sessions. See its [README](herdr/cave-wall/README.md). |
+| `herdr/app-mods/` | Ugg mods for the Herdr desktop app: sync, space groups, reset. See its [README](herdr/app-mods/README.md). |
 | `README.md` | This rock. You read now. |
 
 ## Ugg brain (`CLAUDE.md`)

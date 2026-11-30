@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "title": "Ugg palette entries",
+  "palette": [
+    { "group": "Ugg", "title": "Toggle Changes panel", "command": "mod.open", "args": { "name": "ugg-changes-toggle" }, "words": "git diff changes panel" },
+    { "group": "Ugg", "title": "Open in VS Code", "command": "mod.open", "args": { "name": "ugg-act-ugg-cavetrail-code-windows" }, "words": "vscode code editor cavetrail" },
+    { "group": "Ugg", "title": "Open GitHub page", "command": "mod.open", "args": { "name": "ugg-act-ugg-cavetrail-github-windows" }, "words": "github pr browser cavetrail" },
+    { "group": "Ugg", "title": "Cave wall: all Claude sessions", "command": "mod.open", "args": { "name": "ugg-act-ugg-cavewall-open-windows" }, "words": "claude sessions cavewall" }
+  ]
+}
