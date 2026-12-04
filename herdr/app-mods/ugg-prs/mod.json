@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Pull requests (githoot)",
+  "focusable": true,
+  "palette": [
+    { "title": "Pull requests (githoot)", "command": "mod.open", "args": { "name": "ugg-prs-toggle" }, "words": "prs pull requests review githoot github ugg" }
+  ]
+}
