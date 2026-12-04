@@ -1,0 +1,15 @@
+{
+  "place": "none",
+  "title": "Argo CD deployments",
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Argo CD deployments",
+      "command": "mod.open",
+      "args": {
+        "name": "ugg-argocd-toggle"
+      },
+      "words": "argocd deploy sync health kubernetes ugg"
+    }
+  ]
+}
